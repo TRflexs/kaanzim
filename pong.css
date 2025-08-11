@@ -1,0 +1,108 @@
+/* Sıfırla margin/padding, tam ekran yap, scroll engelle */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  font-family: Arial, sans-serif;
+  color: white;
+  user-select: none;
+}
+
+/* Navbar sabit üstte */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background-color: #121212;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 20px;
+  box-sizing: border-box;
+  border-bottom: 2px solid #ff0044;
+  z-index: 1000;
+}
+
+/* Navbar linkler */
+.nav-left a {
+  color: #ddd;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 15px;
+  border: 2px solid #ff0044;
+  border-radius: 5px;
+  margin-right: 10px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-left a:hover {
+  background-color: #ff0044;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Main alanı navbar altından dolduruyor ve içeriği ortalıyor */
+main {
+  position: absolute;
+  top: 50px; /* navbar yüksekliği */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Oyun kutusu */
+#game {
+  width: 700px;
+  height: 400px;
+  background: #111;
+  border: 2px solid white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Rakletler */
+.paddle {
+  position: absolute;
+  width: 12px;
+  height: 80px;
+  background: #0f0;
+  border-radius: 5px;
+}
+
+#playerPaddle {
+  left: 10px;
+  top: 160px;
+}
+
+#aiPaddle {
+  right: 10px;
+  top: 160px;
+  background: #f00;
+}
+
+/* Top */
+#ball {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: white;
+  border-radius: 50%;
+  left: 342.5px;
+  top: 192.5px;
+}
+
+/* Skor */
+#score {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  top: 10px;
+  font-size: 24px;
+}

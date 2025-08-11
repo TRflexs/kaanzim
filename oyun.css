@@ -1,0 +1,93 @@
+/* Genel ayarları biraz elden geçirelim */
+body {
+  background: #121212;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  margin: 0; /* üstten boşluk kaldırıldı çünkü navbar sabit */
+  padding-top: 60px; /* navbar yüksekliği kadar boşluk ver */
+  display: flex;
+  justify-content: center;
+}
+
+/* Navbar ayarları */
+.navbar {
+  position: fixed; /* sabit üstte */
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background-color: #1f1f1f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.8);
+  z-index: 1000;
+  flex-wrap: nowrap; /* yan yana dursun */
+}
+
+.nav-left a,
+.nav-right a {
+  color: #ddd;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border: 2px solid #ff0044;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin: 0 5px;
+  display: inline-block;
+  white-space: nowrap; /* satır kaydırmasın */
+}
+
+.nav-left a:hover,
+.nav-right a:hover {
+  background-color: #ff0044;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Kartlar container'ı ortaya al */
+#cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  justify-content: center;
+  margin: 0 auto; /* ortaya al */
+  padding-bottom: 40px;
+}
+
+/* Kartlar */
+.card {
+  background: #222;
+  border-radius: 8px;
+  width: 180px;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 0 8px #000;
+  transition: transform 0.2s ease;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #555;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+}
+
+.card .title {
+  padding: 10px 5px;
+  font-weight: bold;
+  font-size: 16px;
+  user-select: none;
+}
